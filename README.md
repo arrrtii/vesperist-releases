@@ -11,15 +11,15 @@ Download the latest **Windows (`x86_64`)** and **Linux / SteamOS (`x86_64`)** bu
 ## Quick Start
 
 ### Windows (`x86_64`)
-1. Download `vesperist-v0.1.0-windows-x86_64.zip` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
+1. Download `vesperist-v0.2.0-windows-x86_64.zip` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
 2. Extract the archive and launch `Vesperist.exe`.
 
 ### Linux & SteamOS (`x86_64`)
-1. Download `vesperist-v0.1.0-linux-x86_64.tar.gz` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
+1. Download `vesperist-v0.2.0-linux-x86_64.tar.gz` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
 2. Extract and run:
    ```sh
-   tar -xzf vesperist-v0.1.0-linux-x86_64.tar.gz
-   cd vesperist-v0.1.0-linux-x86_64
+   tar -xzf vesperist-v0.2.0-linux-x86_64.tar.gz
+   cd vesperist-v0.2.0-linux-x86_64
    ./Vesperist.x86_64
    ```
    *(Executable permissions are pre-set in the archive; if your extractor strips them, run `chmod +x Vesperist.x86_64`.)*
@@ -28,7 +28,7 @@ Download the latest **Windows (`x86_64`)** and **Linux / SteamOS (`x86_64`)** bu
 ### Verify Downloads (SHA-256)
 Every release includes a `SHA256SUMS.txt` file:
 - **Linux / macOS:** `sha256sum -c SHA256SUMS.txt`
-- **Windows (PowerShell):** `Get-FileHash vesperist-v0.1.0-windows-x86_64.zip -Algorithm SHA256`
+- **Windows (PowerShell):** `Get-FileHash vesperist-v0.2.0-windows-x86_64.zip -Algorithm SHA256`
 
 ---
 
@@ -36,9 +36,9 @@ Every release includes a `SHA256SUMS.txt` file:
 
 | Action | Keyboard | Controller |
 |---|---|---|
-| Move | WASD or Arrow Keys | Left Stick |
-| Interact (Bells & Valves) | E | A |
-| Menu Navigation & Select | Arrows, Enter / Space | D-Pad, A |
+| Move | WASD or Arrow Keys | Left Stick or D-Pad |
+| Interact (Bells, Valves & Landmarks) | E | A |
+| Menu Navigation & Select | Arrows, Enter / Space | Left Stick or D-Pad, A |
 | Back / Cancel | Escape | B |
 | Pause | Escape | Start |
 | Performance Overlay | F3 | Click Right Stick (R3) |
@@ -47,11 +47,12 @@ Every release includes a `SHA256SUMS.txt` file:
 
 ## Features & Accessibility
 
-- **Two Full Campaign Stages:** *The Drowned Market* (full long route with auction wharf, dye courts, lock decks, alternate ferry path, and Abbey Warden) and *The Floodworks* (twin canal sluices, dual-flank pressure valves, and Floodworks Warden).
-- **Two Starting Relics & Nine-Weapon Arsenal:** Handbell or Processional Censer starters with innate modifiers, plus 9 distinct automatic weapons and 6 buffs scaling Levels 1–10.
-- **Bell Foundry Meta-Progression:** Permanently upgrade Damage, Max Health, Weapon Slots, and Buff Slots using stage-scaled miniboss and boss bounties.
-- **Accessibility:** Independent Music & Effects volume sliders, **Reduced Flash** mode (softens flashes, reduces particles, and stills canal water), shape/text-backed cues, and full gamepad navigation.
-- **Safe Local Saves:** Atomic locked saves with automatic backup recovery stored in `%APPDATA%\Godot\app_userdata\Vesperist` (Windows) or `~/.local/share/godot/app_userdata/Vesperist` (Linux).
+- **Two Full Long Route Stages:** *The Drowned Market* (6 tight crossings with Answering Bells, 7 free-draft Relic Caches, an alternate ferry route, and the Abbey Warden) and *The Floodworks* (6 braided twin-conduit bays, dual-flank pressure valves, 8 Relic Caches, and the Floodworks Warden).
+- **Four Starting Relics & Nine-Weapon Arsenal:** Start with **Handbell** or **Processional Censer**, unlock **Gate Cleaver** and **Votive Satellites**, and build across 9 weapons with Level 3/6/9 milestones, Level 10 Transfigurations, and Level-1 Relic Resonances.
+- **Rare Battlefield Drops:** Collect **Sanctuary Vials** for instant healing, **Lodestone Reliquaries** to pull every silver filing on the map, and **Dawn Carillon** for a 20-second sunburst super-attack.
+- **Bell Foundry Meta-Progression:** Permanently upgrade Damage, Max Health, Weapon Slots, and Buff Slots using miniboss and boss bounties.
+- **Icon-First UI & Accessibility:** Clean icon-based menus, independent Music & Effects sliders, **Reduced Flash** mode, shape-and-motion cues, and full gamepad navigation.
+- **Safe Local Saves:** Stored automatically in `%APPDATA%\Godot\app_userdata\Vesperist` (Windows) or `~/.local/share/godot/app_userdata/Vesperist` (Linux).
 
 ## System Requirements
 
