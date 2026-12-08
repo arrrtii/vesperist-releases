@@ -4,6 +4,12 @@ All notable changes to **Vesperist** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.0a] - 2026-12-08 — Hotfix
+
+### Fixed
+- **Rare Drops Stopping Mid-Run:** Fixed an issue where Sanctuary Vials, Lodestone Reliquaries, and Dawn Carillons stopped dropping once several uncollected drops were left behind earlier in a run.
+- **Late-Run Frame Drops From XP Shards:** Nearby silver filings now merge into brighter cyan and gold crystal clusters (preserving all XP) and render smoothly even when hundreds of enemies fall in one area.
+
 ## [0.2.0] - 2026-12-08 — "The Tactile Parish"
 
 A major update bringing punchier combat, deeper buildcraft, rare battlefield drops, a reinvented Stage 1, a full Long Route for Stage 2, and a cleaner icon-first interface. Existing saves carry over automatically.
