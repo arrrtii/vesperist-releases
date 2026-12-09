@@ -4,6 +4,69 @@ All notable changes to **Vesperist** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.4.0] - 2026-12-09 — "The Funeral Exchange"
+
+Introduces Stage 3 (*The Funeral Exchange*), expands the arsenal to 12 weapons and 5 starters with **Weapon Evolution (Relic Fusion)** and positioning-driven **Cadence Crits**, unlocks modular **Vigil Tiers I–VI** with deeper Bell Foundry ranks, and hardens late-game frame pacing. Existing saves carry over automatically.
+
+### New Stage — Stage 3: *The Funeral Exchange*
+- **4 New Transit Hall Districts:** Push across **Cullet Docks** (hearse unloading slips & slag-ramp bypasses), **Sorting Concourse** (parallel tram lanes & canal pits), **Signal Viaduct** (staggered stone piers, thermal draft grates & a counterweight swing-bridge shortcut), and **The Exchange Turntable**.
+- **2 Interactive Set-Piece Landmarks:** Drop the **Hearse Unloading Gantry** to crush and slow crowds along the track, and throw the **Viaduct Signal Switchboard** to fire a clearing chime down the viaduct.
+- **New Boss — The Exchange Warden:** Guarded by **3 rotating Signal Lanterns** (two vulnerable and one shielded at a time) and armed with three telegraphed specials (*Track Pour*, *In–Out Annealing Ring*, and *Twin Prism Sweep*) for a **15-coin** clear bounty.
+
+### Arsenal Expansion, Weapon Evolution & Cadence Crits
+- **3 New Weapons, Starter #5 & Archetype Reworks:**
+  - **Vesper Lantern** *(Unlockable Starter #5 after clearing Stage 2)* — Projects a perpendicular honey-gold beam that illuminates foes so they take bonus damage from all your weapons.
+  - **Belfry Pendulum** — Lobbed parabolic bronze bell-mortar targeting dense clusters with a skipping rebound crater, leaving **Gate Cleaver** as the sole directional melee cleave.
+  - **Vigil Trip-Chimes** — Pitches proximity brass chime-stakes linked by glowing tripwires that detonate in escalating chain reactions.
+  - **Ferry Chain** *(Reworked)* — Returning harbor anchor-reel boomerang that pierces outbound, snaps at apex, and winches back to the keeper's live moving position.
+- **16 Relic Resonances (8 New):** Added *Prism Rail*, *Counterweight Arc*, *Carillon Detonation*, *Vesper Beacon*, *Luminous Orbit*, *Counterweight Cleave*, *Conductor Rounds*, and *Sympathetic Alarum*.
+- **Weapon Evolution (Relic Fusion):** Whenever any two different weapons reach Level 10, they merge into a single gilded **Evolved Relic (`★`)** combining both Level 10 kits at amplified power, preserving all parent Resonances, and **freeing a weapon slot** so you can draft a fresh weapon.
+  - **12 Signature Named Evolutions (2 Partners Per Weapon):** **Carillon Thurible**, **Stormglass Thurible**, **Harbor Broadside**, **Portcullis Lance**, **Sovereign Carillon Halo**, **Prism Rail**, **Belfry Maelstrom**, **Cathedral Carillon**, **Solar Monstrance**, **Belfry Guillotine**, **Voltaic Repeater**, and **Choir Alarum**, plus universal fusion for any other Level 10 pair.
+  - **Live Draft Previews & Tier IV Presentation:** Level 9 → 10 draft cards preview the resulting evolution (`★ EVOLVES → ... (+1 Slot)`), and evolved attacks feature gilded Tier IV visuals, custom icons, HUD/Pause chips, and Results damage breakdown rows.
+- **Positioning-Driven Cadence Crits (1.5×):** Land crisp golden critical hits by striking recovering elites or staggered Wardens (*Counter-Strike*), attacking behind a boss or miniboss (*Back-Arc*), or hitting weapon *Sweetspots*.
+
+### Painterly Glass Vespers Art, UI & Water Overhaul
+- **Full Painterly Art & Animated Projectiles:** Redrew keeper, enemies, bosses, props, landmarks, shrines, drops, floor tiles, and multi-frame animated projectile flipbooks in the cohesive painterly **Glass Vespers** style.
+- **Gothic Leaded-Glass HUD, Menus & 65 Custom Icons:** Redesigned the HUD, Draft, Pause, Start, Foundry, Settings, and Results screens with leaded stained-glass framing, distinct weapon vs. buff color coding, and 65 painterly icons across 5 mipmapped atlases.
+- **Animated Plum Canal Water & Shoreline Shaders:** Added rich deep-plum canal water and animated edge-lapping shoreline shaders framing every walkway and crossing.
+
+### Vigil Tiers I–VI & Deeper Bell Foundry
+- **Modular Vigil Vows (Unlocks After Clearing Stage 2):** Toggle up to 6 pre-run challenge Vows (**Quickening**, **Iron Shrouds**, **Double Knell**, **Silent Rope**, **Sparse Relics**, **Thin Vial**) to earn **+20% bonus Foundry Coins per active Vow on Stage Boss clears**.
+- **Expanded Bell Foundry Ranks & Deeds:** Core upgrades now scale up to **Ranks 6–8** alongside 2 new Parish Deeds (*The Exchange Dispatched* and *Keeper of the Vigil*).
+
+### Performance & Pre-Release Audit
+- **Crowded-Combat Frame Pacing & Batching:** Replaced per-sprite VFX transforms with a multi-atlas quad batcher, batched falling corpses, cloth scraps, and `RenderingServer` particle arrays, enabled mipmaps and first-frame shader/font warmup, eliminated `RoseMinimap` triangulation errors, and optimized mortar targeting, filing pickups, navigation negative-caching, and deferred mid-run hint disk writes.
+- **Pause & Results Evolution Polish:** Consumed Level 10 parent weapons display cleanly in the Results damage breakdown alongside custom evolved relic emblems across HUD, Pause, and Results.
+
+## [0.3.0] - 2026-12-08 — "Voices of the Procession"
+
+Triples enemy variety, brings every district to life with shrines and dynamic events, expands the Bell Foundry to 14 permanent upgrades with Parish Deeds and free rank toggles, and introduces adaptive music and evolving weapon visuals. Existing saves migrate automatically with a backup copy.
+
+### New Enemies & Rotating Minibosses
+- **4 New Ordinary Enemies:**
+  - **Glass Weeper:** Fast rose-glass swarmer that drops a timed shatter ring on death, damaging both you and nearby monsters for chain-pop kiting.
+  - **Choir Cantor:** Hooded ranged disruptor firing slow, sidesteppable resonance orbs.
+  - **Sluice Dredger:** Floodworks copper brute venting glowing pressure puddles along walkways.
+  - **Lantern Thurifer:** Procession anchor tethering nearby mourners for bonus speed and knockback resistance.
+- **2 New Rotating Minibosses:** **The Precentor** (rallies nearby mourners into directed files) and **The Sluice-Valve Diver** (cross-vent steam lanes and leap slams) now rotate with the Chain Sexton on the 3-minute clock and spawn in wide crossing courts.
+- **15-Minute Countdown & Empowered Overtime Foes:** A 15:00 countdown timer now sits at the top of the screen encouraging you to finish before time runs out. Past the 15-minute mark, newly arriving enemies and minibosses spawn larger, crimson-tinted, and empowered (15× health, 2× damage, same XP).
+- **Smoother Opening Pacing:** Stage 1 now opens with smaller Mourner packs before gradually introducing Pallbearers and new enemy types as you push deeper into each stage.
+
+### Living Crossings, Shrines & Hazards
+- **Wayside Parish Shrines:** Discover optional-branch shrines for single-use blessings — **Votive Blood-Brazier** (trade 30% HP for a free draft), **Toll-Keeper's Scales** (advance swiftly in 35s for +1 coin), and **Sanctuary Font** (+50% HP and 8s haste).
+- **Dynamic Crossing Events:** Encounter the drifting **Funeral Barge** along Dye Quay, intercept the gold-trimmed **Tithing Pallbearer** for an extra coin, pull the **Sluice Jam Shortcut Winch** to open a speedrun gangplank, watch for periodic **Floodworks Steam Vents**, and smash **Dye Barrels** and **Oil Drums** mid-fight.
+- **Redesigned Stage 2 (*The Floodworks*):** Rebuilt into a longer, far more varied and challenging ascent across 9 distinct hydraulic sectors (from the Sluice Forebay and Flywheel Octagon through the Governor's Switchback, Cistern Causeway, Great Pressure Organ Promenade, and Surge Gauntlet) ending in a redesigned **3-valve Pump Hall** against a much tougher Floodworks Warden.
+
+### Buildcraft, Bell Foundry & Deeds
+- **8 Level-1 Relic Resonances:** Added 6 new build-defining pairs alongside *Antiphon* and *The Returning Wake* — **Toll & Thurible**, **Conductive Mist**, **Chain-Shot Broadside**, **Rail & Guillotine**, **Harmonic Orbit**, and **Magnetic Harvest** — all previewed on draft cards.
+- **Expanded Tabbed Bell Foundry (14 Upgrades) & Rebalanced Costs:** Organized into **Core**, **Utility**, and **Deeds** tabs (`LB / RB` or `Q / E`) with clear stat labels (**Damage**, **Max Health**, **Attack Speed**, **Move Speed**, **Attack Reach**, **Weapon Slots**, **Buff Slots**, **Pickup Radius**, **XP Gain**, **Rare Drop Rate**, **Draft Rerolls**, **Draft Banishes**, **Hit Recovery**, and **Revive (1/Run)**), rebalanced costs, and free **Rank Toggles** to dial down any upgrade for challenge runs.
+- **7 One-Time Parish Deeds:** Earn bonus coins across your first runs by ringing your first bell, reaching District 2, claiming a Relic Cache, felling a Miniboss, triggering a Resonance, clearing Stage 1 under 5 minutes, and clearing with a Level 10 weapon.
+
+### Presentation, Audio & HUD
+- **Evolving Weapon Visuals & Boss Polish:** All 9 weapons visually escalate across Tiers I, II, and III as they level up. Wardens now display entrance epitaphs, lock-in attack flashes, and a crimson Phase II aura.
+- **Adaptive 4-Stem Music & Spatial Sound:** Music smoothly builds and recedes with crowd tension, district depth, miniboss arrivals, and boss Phase II, paired with directional combat sound panning.
+- **HUD & Settings Polish:** Added edge-of-screen directional chevrons for bells, seals, valves, and minibosses, a secondary Miniboss health pill, draft Reroll (`R / X`) and Banish (`B / Y`) buttons, district arrival inscriptions, Run-1 hints, and **Master Volume**, **HUD Scale**, and **Haptics** settings.
+
 ## [0.2.0a] - 2026-12-08 — Hotfix
 
 ### Fixed
