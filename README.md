@@ -11,15 +11,15 @@ Download the latest **Windows (`x86_64`)** and **Linux / SteamOS (`x86_64`)** bu
 ## Quick Start
 
 ### Windows (`x86_64`)
-1. Download `vesperist-v0.4.0-windows-x86_64.zip` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
+1. Download `vesperist-v0.5.0-windows-x86_64.zip` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
 2. Extract the archive and launch `Vesperist.exe`.
 
 ### Linux & SteamOS (`x86_64`)
-1. Download `vesperist-v0.4.0-linux-x86_64.tar.gz` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
+1. Download `vesperist-v0.5.0-linux-x86_64.tar.gz` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
 2. Extract and run:
    ```sh
-   tar -xzf vesperist-v0.4.0-linux-x86_64.tar.gz
-   cd vesperist-v0.4.0-linux-x86_64
+   tar -xzf vesperist-v0.5.0-linux-x86_64.tar.gz
+   cd vesperist-v0.5.0-linux-x86_64
    ./Vesperist.x86_64
    ```
    *(Executable permissions are pre-set in the archive; if your extractor strips them, run `chmod +x Vesperist.x86_64`.)*
@@ -28,7 +28,7 @@ Download the latest **Windows (`x86_64`)** and **Linux / SteamOS (`x86_64`)** bu
 ### Verify Downloads (SHA-256)
 Every release includes a `SHA256SUMS.txt` file:
 - **Linux / macOS:** `sha256sum -c SHA256SUMS.txt`
-- **Windows (PowerShell):** `Get-FileHash vesperist-v0.4.0-windows-x86_64.zip -Algorithm SHA256`
+- **Windows (PowerShell):** `Get-FileHash vesperist-v0.5.0-windows-x86_64.zip -Algorithm SHA256`
 
 ---
 

@@ -4,6 +4,33 @@ All notable changes to **Vesperist** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.0] - 2026-12-10 — "The Drowned Carillon & Annealer's Kiln"
+
+Delivers the **Stage 4 & Stage 5 campaign expansion** (*The Drowned Carillon* and *The Annealer's Kiln*), a **graduated Stage 1 → 5 core mechanics ladder**, **15 weapons / 7 starters / 8 buffs / 22 resonances / 15 signature evolutions**, **10 unlockable Bell Charms**, the Schema v3 endgame suite (**Parish Ledger**, **Daily Vigil & Shareable Seeds**, **The Long Night** 5-stage endless ward relay, **Vigil Tiers VII–X**, and **Prestige Cosmetics**), **38 bespoke painterly Glass Vespers art assets**, and **4 speed-blended Keeper movement gaits** (Walk, Jog, Run, Haste Sprint). Existing v1/v2 saves migrate automatically with a backup copy.
+
+### New Stages — Stage 4 (*The Drowned Carillon*) & Stage 5 (*The Annealer's Kiln*)
+- **Stage 4 — *The Drowned Carillon* (*Boss Bounty: 20 coins; Miniboss: 4 coins*):**
+  - **4 Submerged Cathedral Districts:** Choose between **Twin Selectable Bell Bridges** in **Sunken Narthex**, time the **45-second Parish Tide Cycle** across flooding ferry causeways and dry stone cloisters in **Ossuary Choir**, weave past **Swaying Clockwork Censer Pendulums** in **Damping Galleries**, and ascend to **The Sovereign Belfry**.
+  - **Miniboss — *The Mirror-Glass Verger*:** Faceted stained-glass diamond sentinel projecting 3 slow-rotating ruby prism beams (`120°` apart) alongside 1-hit **Glass Echo** decoys.
+  - **Boss — *The Bell Founder (Arch-Vesperist)*:** Guarded in Phase 1 by **2 Iron Seals** and **2 Submerged Bell Winches**, followed by Phase 2 (*Raised Bell Floor Sweeps*, *Double Carillon Peal*, *Processional Cross* `+` → `×`, *Shattered Rose*, *Choir Procession*) and the playable **Sovereign Dawn Peal** finale.
+- **Stage 5 — *The Annealer's Kiln* (*Boss Bounty: 28 coins; Miniboss: 5 coins*):**
+  - **4 Subterranean Furnace Districts:** *Cullet Hoppers* (twin Slag-Sluice Drawbridges) → *The Annealing Ovens* (**35-second Kiln Draft Cycle** scorching open bays while shadowed **Cooling Alcoves** stay safe) → *The Crucible Gallery* (interactive **Molten Pour Trough** & **Foundry Bellows Valve** landmarks, pendulums, and Sealed Vesper Vault) → *The Master Furnace*.
+  - **New Foes:** **Annealed Strider** (telegraphed short-lunge flanker) and **The Clockwork Verger** miniboss (rotating `+`/`×` escapement cross + 2 destructible **Chime Pylons** that stagger the Verger on shatter).
+  - **Boss — *The Arch-Annealer*:** Protected in Phase 1 by **3 Dual-Path Annealing Mirrors** (shatter with any weapon OR focus via `Interact` to beam furnace fire onto its carapace), followed by Phase 2 (*Crucible Pour*, *Annealing Wave*, *Prism Focus*, *Slag-Golem Summon*) and the playable **Master Kiln Quench** finale.
+
+### Graduated Stage 1 → 5 Core Mechanics Ladder
+- **Stage 1 (*The Drowned Market*):** Foundation bell-routing and shrine fundamentals with **8 buffs competing for 6 slots** (*Harmonic Edge* & *Leaded Ward*) and the **15-weapon / 22-resonance / 15-signature-evolution** roster. Clearing Stage 1 unlocks Tier-1 **Bell Charms**.
+- **Stage 2 (*The Floodworks*):** Adds directional **Hydraulic Surge Currents**, **Anointed Elites Tier I** (*Resonant* & *Gilded-Tithe*), and the **Glass-Eater's Chalice** Penance Altar.
+- **Stage 3 (*The Funeral Exchange*):** Adds **Anointed Elites Tier II** (*Mirror-Shielded* `120°` frontal projectile guard & *Cinder-Wake*), **Mirror-Shard Pact**, **Toll-Master's Wager**, **Kiln Stoker** slag-strip enemies, and optional **Sealed Vesper Vaults** (22-second collapsing vault sprint).
+- **Stage 4 (*The Drowned Carillon*):** Adds **Bell-Toll Resonance Surge** (6s `+20%` cadence & crit surge on any bell/winch pull), **Acolyte Chimer** vanguard enemies, and **The Censer Patriarch** miniboss.
+- **Stage 5 (*The Annealer's Kiln*):** Combines all prior layers with the **35s Kiln Draft Cycle**, **Annealed Striders**, **The Clockwork Verger**, and **Dual-Path Annealing Mirrors**.
+
+### Arsenal, Bell Charms, Art & Movement Polish
+- **3 New Positioning-Driven Weapons & 2 New Starters:** **Cullet Blower** *(Starter #6)*, **Prism Anchor** *(Starter #7)*, and **Choir Organ**, completing a **15-Pane Rose Dial** with 3 new Signature Evolutions (**Annealed Wake**, **Kiln Pipe-Organ**, **Cathedral Loom**) and 6 new Level-1 Resonances.
+- **10 Graduated Bell Charms (Pre-Run Keepsake Slot):** Unlockable across Stage 1–4 clears (*Cracked Clapper*, *Ferryman's Penny*, *Salt-Glass Monocle*, *Sexton's Shackle*, *Kiln-Slag Pendant*, *Dyer's Thimble*, *Founder's Tuning Fork*, *Weeper's Phial*, *Verger's Prism*, *Lead-Weighted Rope*), selectable on `StartScreen`.
+- **Endgame Modes & Parish Ledger (`Schema v3`):** Three-tab **Parish Ledger** (Codex, Bestiary, Crossing History & Personal Bests), deterministic **Daily Vigil & 8-Char Shareable Seeds**, **The Long Night** 5-stage Endless Ward Relay with **Foundry Anvil** intermissions, **Vigil Tiers VII–X**, and **14 Prestige Cosmetics** (Cape Trims, Lantern Tints, Dawn-Peal Chimes, Foundry Banners).
+- **Painterly Glass Vespers Art & 4-Gait Keeper Animation:** Replaced all new boss, miniboss, enemy, landmark, mirror, altar, vault, and UI icon assets with bespoke painterly transparent RGBA atlases (`bell_founder.png`, `arch_annealer.png`, `parish_figures_v06.png`, `v06_landmarks.png`, `icons_v06_a.png`, `icons_v06_b.png`), and added **4 phase-synced 16-frame Keeper movement variations** (**Walk**, **Jog**, **Run**, **Haste Sprint**) that smoothly blend by player speed (keyboard 100% runs; analog controller `< 75%` walks).
+
 ## [0.4.0] - 2026-12-09 — "The Funeral Exchange"
 
 Introduces Stage 3 (*The Funeral Exchange*), expands the arsenal to 12 weapons and 5 starters with **Weapon Evolution (Relic Fusion)** and positioning-driven **Cadence Crits**, unlocks modular **Vigil Tiers I–VI** with deeper Bell Foundry ranks, and hardens late-game frame pacing. Existing saves carry over automatically.
