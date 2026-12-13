@@ -78,4 +78,4 @@ Coins, Foundry purchases and unlocked stages carry over. Each attempt starts at 
 
 ## License & Credits
 
-Created by **Artur (arrrtii)** with Godot. Vesperist is licensed under the [GNU GPL v3.0](LICENSE). See the [source repository](https://github.com/arrrtii/vesperist-game), [credits](CREDITS.md) and [third-party notices](GAME_LICENSES.txt).
+Created by **Artur (arrrtii)** with Godot. Copyright © 2026 Artur (arrrtii). All rights reserved — official releases are free to download and play for personal use under [LICENSE](LICENSE). See [credits](CREDITS.md) and [third-party notices](GAME_LICENSES.txt).
