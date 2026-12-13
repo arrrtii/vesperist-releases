@@ -1,73 +1,81 @@
-﻿# Vesperist â€” Releases
+# Vesperist
 
-![Vesperist â€” Glass Vespers](assets/glass-vespers.png)
+**Ring the bell. Cross the canal. Try to outrun what heard you.**
 
-Take a bell keeper through a flooded Gothic parish in this isometric 2.5D horde-survival roguelike. Choose a starting relic, gather silver filings to draft weapons and buffs, ring the bridge bell or work the flood valves under rising pressure, and defeat the stage warden to open the next ward.
+[Download for Windows or Linux](https://github.com/arrrtii/vesperist-releases/releases) · [Screenshots](#five-stages-of-the-flood) · [Controls](#controls) · [Release notes](CHANGELOG.md)
 
-Download the latest **Windows (`x86_64`)** and **Linux / SteamOS (`x86_64`)** builds from the **[Releases](https://github.com/arrrtii/vesperist-releases/releases/latest)** page.
+![Silver-blue XP shards light the way past a crowd of mourners beside the Drowned Market bridge.](docs/screenshots/drowned-market.jpg)
 
----
+You keep the bells of a flooded Gothic parish. Tonight, the dead are following the sound.
 
-## Quick Start
+Vesperist is an isometric survival roguelike. Your relics attack automatically. You decide where to stand, when to double back for silver filings, and when to pull the bell rope. The great bell opens the bridge and draws the procession to the spot where you rang it.
 
-### Windows (`x86_64`)
-1. Download `vesperist-v0.5.0-windows-x86_64.zip` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
-2. Extract the archive and launch `Vesperist.exe`.
+## Your first crossing
 
-### Linux & SteamOS (`x86_64`)
-1. Download `vesperist-v0.5.0-linux-x86_64.tar.gz` from [Releases](https://github.com/arrrtii/vesperist-releases/releases/latest).
-2. Extract and run:
-   ```sh
-   tar -xzf vesperist-v0.5.0-linux-x86_64.tar.gz
-   cd vesperist-v0.5.0-linux-x86_64
-   ./Vesperist.x86_64
-   ```
-   *(Executable permissions are pre-set in the archive; if your extractor strips them, run `chmod +x Vesperist.x86_64`.)*
-3. **Steam Deck:** Add `Vesperist.x86_64` to Steam as a non-Steam game in Gaming Mode.
+- **Fight with your feet.** The Handbell strikes the nearest enemy on each beat. Step toward a dangerous target to pick it out of the crowd, then slip through the gap. A red lane with teeth marks an incoming charge.
+- **Follow the silver.** Collect filings to level up and choose a relic or a buff. Try pairing a ring of orbiting votives with a chain that reaches across the quay. Break a glinting chest for a heal, a magnet, or a few seconds of extra firepower.
+- **Keep moving.** Double chevrons mark the way forward. Single chevrons lead to detours. The crowd keeps growing while you linger, and enemies farther along the route yield more experience for the fight.
+- **Bring the bounty home.** Defeat the stage warden to open the next map. Even if you fall, you keep the coins earned from minibosses. Spend them at the Bell Foundry to improve your next attempt.
 
-### Verify Downloads (SHA-256)
-Every release includes a `SHA256SUMS.txt` file:
-- **Linux / macOS:** `sha256sum -c SHA256SUMS.txt`
-- **Windows (PowerShell):** `Get-FileHash vesperist-v0.5.0-windows-x86_64.zip -Algorithm SHA256`
+<details>
+<summary><strong>See a level-up choice</strong> · More reach, a trail of incense, or a harder hit?</summary>
 
----
+![The draft offers Resonant Reach, Processional Censer and Tempered Strike at level two.](docs/screenshots/relic-draft.jpg)
 
-## Controls
+</details>
+
+## Five stages of the flood
+
+The Drowned Market is the first of five stages. Beyond the market, each crossing has its own rules.
+
+| [The Floodworks](docs/screenshots/floodworks.jpg) | [The Funeral Exchange](docs/screenshots/funeral-exchange.jpg) |
+|:---:|:---:|
+| [![Teal water surrounds a pump house as the keeper approaches a valve.](docs/screenshots/floodworks.jpg)](docs/screenshots/floodworks.jpg) | [![A circular rose-glass attack spreads across the Exchange turntable.](docs/screenshots/funeral-exchange.jpg)](docs/screenshots/funeral-exchange.jpg) |
+| Work the valves while the dead close in. | Watch the signal lanterns and dodge the warden’s glass rings. |
+| **[The Drowned Carillon](docs/screenshots/carillon.jpg)** | **[The Annealer’s Kiln](docs/screenshots/kiln.jpg)** |
+| [![Two ruby charge lanes cross between the keeper and the bells.](docs/screenshots/carillon.jpg)](docs/screenshots/carillon.jpg) | [![A golden attack cuts across the furnace-lit approach to a glass bridge.](docs/screenshots/kiln.jpg)](docs/screenshots/kiln.jpg) |
+| Find a way out between crossing attacks. | Turn the mirrors in the heat of the foundry. |
+
+*Captured in-engine at 1280 × 800. Encounters were staged for the gallery. The opening shot shows the gameplay HUD, with the HUD hidden in the four stage views. Click a scene for the full image.*
+
+**A different run tomorrow.** Daily Vigil gives everyone the same stage, starting relic and vows for the day. Clear the fourth stage to unlock Long Night, an endless run through increasingly difficult wards.
+
+## Play
+
+Choose the archive for your system on the [releases page](https://github.com/arrrtii/vesperist-releases/releases). Both builds require a 64-bit x86 processor and OpenGL 3.3 graphics. Each release includes `SHA256SUMS.txt` for verifying downloads.
+
+| Platform | Getting started |
+|---|---|
+| Windows 10 or 11 | Extract the Windows `.zip` and launch `Vesperist.exe`. |
+| Linux | Extract the Linux `.tar.gz` and run `./Vesperist.x86_64`. If needed, run `chmod +x Vesperist.x86_64` first. |
+| Steam Deck & Linux Handhelds | In Desktop Mode, extract the Linux archive and add `Vesperist.x86_64` to Steam as a non-Steam game. Verified on ROG Ally X (Bazzite); original LCD Steam Deck checks remain in progress. |
+
+### Controls
 
 | Action | Keyboard | Controller |
 |---|---|---|
-| Move | WASD or Arrow Keys | Left Stick or D-Pad |
-| Interact (Bells, Valves & Landmarks) | E | A |
-| Menu Navigation & Select | Arrows, Enter / Space | Left Stick or D-Pad, A |
-| Back / Cancel | Escape | B |
-| Pause | Escape | Start |
-| Performance Overlay | F3 | Click Right Stick (R3) |
+| Move | WASD or arrows | Left stick or D-pad |
+| Slip-Step evade | Space or Shift | B or RB |
+| Ring a bell, turn a valve or use a shrine | E | A |
+| Navigate and select | Arrows, Enter or Space | Left stick or D-pad, A |
+| Reroll / banish / pin a draft choice | R / B / L | X / Y / LB (or LT) |
+| Switch Foundry tabs | Q / E | LB / RB |
+| Go back | Esc | B |
+| Pause | Esc | Start |
+| Toggle performance overlay | F3 | Right stick click |
 
----
+**Settings** include HUD scale, reduced flash, controller vibration and separate master, music and effects volumes.
 
-## Features & Accessibility
+<details>
+<summary>Where are my saves?</summary>
 
-- **Three Full Long Route Stages:** *The Drowned Market*, *The Floodworks*, and *The Funeral Exchange*, each with Answering Bells, Relic Caches, interactive landmarks, shrines, and multi-phase stage Wardens.
-- **Five Starting Relics, Twelve Weapons & Relic Evolution:** Unlock **Gate Cleaver**, **Votive Satellites**, and **Vesper Lantern**, pair **16 Level-1 Relic Resonances**, and fuse any two Level 10 weapons into **12 Signature Evolved Relics** (freeing a weapon slot).
-- **Rare Battlefield Drops:** Collect **Sanctuary Vials** for instant healing, **Lodestone Reliquaries** to pull every silver filing on the map, and **Dawn Carillon** for a 20-second sunburst super-attack.
-- **Bell Foundry, Parish Deeds & Vigil Tiers I–VI:** Permanently upgrade 14 Foundry stats (up to Ranks 6–8), complete Parish Deeds, and toggle up to 6 modular **Vigil Vows** for +20% bonus coins per Vow.
-- **Icon-First UI & Accessibility:** Clean icon-based menus, independent Music & Effects sliders, **Reduced Flash** mode, shape-and-motion cues, and full gamepad navigation.
-- **Safe Local Saves:** Stored automatically in `%APPDATA%\Godot\app_userdata\Vesperist` (Windows) or `~/.local/share/godot/app_userdata/Vesperist` (Linux).
+- Windows — `%APPDATA%\Godot\app_userdata\Vesperist`
+- Linux and SteamOS — `~/.local/share/godot/app_userdata/Vesperist`
 
-## System Requirements
+Coins, Foundry purchases and unlocked stages carry over. Each attempt starts at level one with a fresh loadout.
 
-- **OS:** 64-bit Windows 10/11 or 64-bit Linux / SteamOS (`x86_64`)
-- **Graphics:** OpenGL 3.3 / GLES3-capable GPU
-- **Target Hardware:** Original LCD Steam Deck (1280 Ã— 800) through desktop 1080p+ displays
-
-## Feedback & Bug Reports
-
-Found a bug or have gameplay feedback? Please open an issue using the **[Issue Tracker](https://github.com/arrrtii/vesperist-releases/issues)** and include your game version (shown on the title screen), OS/device, and steps to reproduce.
+</details>
 
 ## License & Credits
 
-- **Vesperist** is licensed under the **GNU General Public License v3.0** â€” see [LICENSE](LICENSE).
-- **Godot Engine 4.7.2** and third-party notices are included in [GAME_LICENSES.txt](GAME_LICENSES.txt) and [CREDITS.md](CREDITS.md).
-- Release history is tracked in [CHANGELOG.md](CHANGELOG.md).
-
-*(This repository distributes compiled release binaries, release notes, and public issue tracking.)*
+Created by **Artur (arrrtii)** with Godot. Vesperist is licensed under the [GNU GPL v3.0](LICENSE). See the [source repository](https://github.com/arrrtii/vesperist-game), [credits](CREDITS.md) and [third-party notices](GAME_LICENSES.txt).

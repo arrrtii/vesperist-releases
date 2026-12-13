@@ -4,6 +4,31 @@ All notable changes to **Vesperist** are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.0] - 2026-12-13 — "The Tempered Crossing"
+
+A major gameplay, performance, and buildcraft release (folding in all `v0.6` work and skipping a separate `0.6` public release). Introduces **Slip-Step Evade & Graze**, **Bell-Cadence Momentum & Grand Peal**, **Level 5 Foundry Temperings**, **Gilded/Prismatic Draft Rarities & Draft Pinning**, **Miniboss 1/3/5 Jackpot Reliquaries**, **Parish Writs**, **Vesper Favor**, **Starter Mastery**, an **expanded 6-Weapon-Slot Bell Foundry economy**, an **HP-focused difficulty rebalance**, **native C++ GDExtension acceleration**, and **handheld UI & power-draw polish**. Existing saves migrate automatically.
+
+### Active Combat & Momentum Loop
+- **Slip-Step Evade & Graze (`Space`/`Shift` or `B`/`RB`):** Crisp short-range evade with brief invulnerability frames. Slipping past hostile charge lanes, projectiles, or shatter rings triggers a **Graze**, shaving active weapon cooldowns, refunding Slip-Step cooldown, and feeding Momentum.
+- **Bell-Cadence Momentum & Grand Peal Overdrive:** Sustained kills and grazes climb 4 Momentum tiers (boosting attack cadence and pickup radius) up to **Grand Peal Overdrive** (`+30%` cadence, extended on kills). Taking a hit drops only 1 tier rather than wiping the meter.
+- **Level-1 Sweetspots & Overkill Shatter:** Expanded boss/miniboss back-arc crit windows and added depth-1 **Overkill Shatter** splash on lethal critical hits, alongside volatile elite chain-pop pressure.
+
+### Buildcraft, Temperings, Draft Agency & Evolutions
+- **Level 5 Foundry Temperings (All 15 Weapons):** Reaching Level 5 on any weapon opens a permanent run-long **Foundry Tempering** choice between 2 mutually exclusive behavioral mutations (30 total). Weapon upgrade cards dynamically preview tempered and starter-adjusted counts and milestone notes.
+- **Smart Weighted Draft, Gilded/Prismatic Rarities & Pinning:** Drafts guarantee at least one owned-upgrade or resonance-completing card, can roll **Gilded (`+2 Lv`)** or **Prismatic (`+3 Lv`)** cards with pity protection, and let you **Pin (`L` / `LB` / `LT`)** any card without losing focus so it is guaranteed to return on your next level-up.
+- **Level 10 + Level 10 Drafted Evolutions:** Weapon Evolution requires both partner weapons to reach Level 10, after which the resulting **Evolved Relic (`★`)** is offered as a guaranteed card on your next upgrade draft (or Miniboss Reliquary roll) rather than auto-fusing mid-upgrade.
+- **Miniboss 1/3/5 Jackpot Reliquaries & Smart Wayside Chests:** Defeating minibosses drops a multi-roll Reliquary Roulette (`1`, `3`, or `5` blessings), and Wayside Chests avoid wasting heals when you are already near full health.
+
+### Expanded Bell Foundry, Meta Goals & Rebalanced Difficulty
+- **6 Weapon Slots & Deeper Bell Foundry:** Expanded maximum **Weapon Slots** from `4` to **`6`** (affordable early slot, steeply scaled endgame slots), deepened Core stats up to **Ranks 10–12**, and expanded Utility Rites (**Pickup Radius**, **XP Gain**, **Rare Drop Rate** up to Rank 8; **Draft Rerolls** up to 6; **Draft Banishes** up to 5; **Hit Recovery** up to 6; **Revives** up to 3).
+- **Parish Writs, Vesper Favor & Starter Mastery:** Added 3 rotating mid-run **Parish Writ** coin bounties (banked immediately and kept on death), **Vesper Favor** bonus starter rotation, **Starter Mastery** tracking, early **Bell Charm** unlocks on first deeds, and near-miss Foundry affordance prompts on Results.
+- **HP-Focused Difficulty Rebalance:** Raised ordinary enemy, miniboss, and Stage 1–5 Warden health pools while keeping fair movement speeds, damage, and telegraphs, alongside tuned rare drop rates for Lodestone Reliquaries and Dawn Carillons.
+
+### Native C++ GDExtension Performance & Visual/Handheld Polish
+- **Native C++ GDExtension (`libvesperist_native`):** Accelerated hot simulation, spatial hashing, crowd separation, navigation, filing clustering, projectile/hazard checks, and batched draw packing in compiled native C++ across Windows and Linux `x86_64` — verified well inside the **180 FPS (5.55 ms)** ROG Ally X frame budget across heavy bridge, boss, evolved, and 500-crystal stress benchmarks.
+- **Idle Menu Power Savings:** Batched stained-glass mosaic rendering and enabled low-processor idle pacing on menus/overlays (restored to uncapped gameplay immediately on entering a run), cutting handheld menu power draw dramatically.
+- **Visual & Controller Polish:** Full 16:9/16:10 expand-aspect rendering without side letterboxing, animated living fire on street braziers, platform-clipped wet canal reflections, bolder handheld level-up focus highlights, and context-accurate controller prompts (`A` only shown on the active focused item).
+
 ## [0.5.0] - 2026-12-10 — "The Drowned Carillon & Annealer's Kiln"
 
 Delivers the **Stage 4 & Stage 5 campaign expansion** (*The Drowned Carillon* and *The Annealer's Kiln*), a **graduated Stage 1 → 5 core mechanics ladder**, **15 weapons / 7 starters / 8 buffs / 22 resonances / 15 signature evolutions**, **10 unlockable Bell Charms**, the Schema v3 endgame suite (**Parish Ledger**, **Daily Vigil & Shareable Seeds**, **The Long Night** 5-stage endless ward relay, **Vigil Tiers VII–X**, and **Prestige Cosmetics**), **38 bespoke painterly Glass Vespers art assets**, and **4 speed-blended Keeper movement gaits** (Walk, Jog, Run, Haste Sprint). Existing v1/v2 saves migrate automatically with a backup copy.
